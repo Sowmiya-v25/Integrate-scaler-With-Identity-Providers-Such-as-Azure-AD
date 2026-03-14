@@ -1,0 +1,1 @@
+# Integrate-scaler-With-Identity-Providers-Such-as-Azure-AD
